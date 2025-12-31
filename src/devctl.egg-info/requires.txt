@@ -1,0 +1,11 @@
+typer[all]
+rich
+gitpython
+pydantic
+tree-sitter
+tree-sitter-languages
+pyyaml
+strictyaml
+radon
+bandit
+safety

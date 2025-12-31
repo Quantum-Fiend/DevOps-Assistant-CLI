@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: devctl
+Version: 0.1.0
+Summary: Smart DevOps Assistant CLI
+Author: Antigravity Agent
+Requires-Dist: typer[all]
+Requires-Dist: rich
+Requires-Dist: gitpython
+Requires-Dist: pydantic
+Requires-Dist: tree-sitter
+Requires-Dist: tree-sitter-languages
+Requires-Dist: pyyaml
+Requires-Dist: strictyaml
+Requires-Dist: radon
+Requires-Dist: bandit
+Requires-Dist: safety
