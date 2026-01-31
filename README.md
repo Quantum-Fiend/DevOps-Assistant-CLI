@@ -178,5 +178,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  Developed with ❤️ for the DevOps Community.
+  Developed with ❤️ By Tushar for the DevOps Community.
 </p>
